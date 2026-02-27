@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const incomeController_1 = require("../controllers/incomeController");
+const router = (0, express_1.Router)();
+router.get('/', incomeController_1.getIncomes);
+router.post('/', incomeController_1.addIncome);
+router.put('/:id', incomeController_1.updateIncome);
+router.delete('/:id', incomeController_1.deleteIncome);
+exports.default = router;

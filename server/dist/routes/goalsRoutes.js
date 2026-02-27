@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const express_1 = require("express");
+const goalsController_1 = require("../controllers/goalsController");
+const router = (0, express_1.Router)();
+router.get('/', goalsController_1.getGoals);
+router.post('/', goalsController_1.addGoal);
+router.put('/:id', goalsController_1.updateGoal);
+router.delete('/:id', goalsController_1.deleteGoal);
+exports.default = router;
